@@ -1,0 +1,4 @@
+
+book source - laravel 12 training kit - agus kurniawan
+run the git from perplexity notes (to be copied to here)
+run herd open from the terminal
